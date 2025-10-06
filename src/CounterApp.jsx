@@ -5,6 +5,7 @@ export const CounterApp = ( {value}) => {
     const counterIncrement = ()  =>  setCounter(c => c + 1);
 
     return <>
+        <h1>INCREMENTADOR</h1>
         <h2>El valor del contador es {counter}</h2>
         <button onClick={ counterIncrement }>Incrementar contador +1</button>
     </>
